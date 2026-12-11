@@ -1,0 +1,27 @@
+# Local-only credentials / secrets
+lab/CREDENTIALS.local.md
+.env
+*.local
+*.secret
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# DefectDojo cloned repo (kept out of repo; can be re-cloned)
+lab/django-DefectDojo/
+
+# Streamlit / app data
+app/data/
+app/*.db
+app/*.sqlite
+
+# OS
+Thumbs.db
+.DS_Store
+
+# External reference material kept locally but not pushed
+ThreatOps-Final-Report*.pdf
+CyberOps Capstone Projects*.pdf
